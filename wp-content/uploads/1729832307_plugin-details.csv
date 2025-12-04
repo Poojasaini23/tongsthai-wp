@@ -1,0 +1,19 @@
+S.No,"Plugin Name",Description,Author,Active/Inactive,"Current Version","Update Available","New Version"
+1,"Advanced Custom Fields PRO","Customize WordPress with powerful, professional and intuitive fields.","WP Engine",Active,6.2.2,No,-
+2,"Akismet Anti-spam: Spam Protection","Used by millions, Akismet is quite possibly the best way in the world to <strong>protect your blog from spam</strong>. Akismet Anti-spam keeps your site protected even while you sleep. To get started: activate the Akismet plugin and then go to your Akismet Settings page to set up your API key.","Automattic - Anti-spam Team",Inactive,5.3,Yes,5.3.3
+3,"All-in-One WP Migration","Migration tool for all your blog data. Import or Export your blog content with a single click.",ServMask,Inactive,7.79,Yes,7.87
+4,"All in One SEO","SEO for WordPress. Features like XML Sitemaps, SEO for custom post types, SEO for blogs, business sites, ecommerce sites, and much more. More than 100 million downloads since 2007.","All in One SEO Team",Active,4.7.3,Yes,4.7.3.1
+5,"Contact Form 7","Just another contact form plugin. Simple but flexible.","Takayuki Miyoshi",Active,5.8.4,Yes,5.9.8
+6,"Duplicate Page","Duplicate Posts, Pages and Custom Posts using single click.",mndpsingh287,Active,4.5.3,Yes,4.5.4
+7,"Google Analytics for WordPress by MonsterInsights","The best Google Analytics plugin for WordPress. See how visitors find and use your website, so you can keep them coming back.",MonsterInsights,Active,9.2.0,No,-
+8,"Hostinger Easy Onboarding","Hostinger Easy Onboarding WordPress plugin.",Hostinger,Active,2.0.19,Yes,2.0.35
+9,"Hostinger Tools","Hostinger WordPress plugin.",Hostinger,Active,3.0.4,Yes,3.0.16
+10,Hotjar,"The fast & visual way to understand your users.",Hotjar,Active,1.0.16,No,-
+11,"LiteSpeed Cache","High-performance page caching and site optimization from LiteSpeed","LiteSpeed Technologies",Inactive,6.5.1,Yes,6.5.2
+12,OptinMonster,"OptinMonster is the best WordPress popup builder plugin that helps you grow your email newsletter list and sales with email popups, exit intent popups, floating bars and more!","OptinMonster Popup Builder Team",Active,2.16.5,No,-
+13,"Sucuri Security - Auditing, Malware Scanner and Hardening","The <a href=""https://sucuri.net/"" target=""_blank"">Sucuri</a> plugin provides the website owner the best Activity Auditing, SiteCheck Remote Malware Scanning, Effective Security Hardening and Post-Hack features. SiteCheck will check for malware, spam, blocklisting and other security issues like .htaccess redirects, hidden eval code, etc. The best thing about it is it's completely free.","Sucuri Inc.",Inactive,1.8.40,Yes,1.9.6
+14,"UserFeedback Lite","See what your analytics software isn’t telling you with powerful UserFeedback surveys.","UserFeedback Team",Active,1.1.1,No,-
+15,"Wordfence Security","Wordfence Security - Anti-virus, Firewall and Malware Scan",Wordfence,Active,7.11.7,No,-
+16,"WPCode Lite","Easily add code snippets in WordPress. Insert scripts to the header and footer, add PHP code snippets with conditional logic, insert ads pixel, custom content, and more.",WPCode,Active,2.2.2,No,-
+17,"WP File Manager","Manage your WP files.",mndpsingh287,Active,7.2.1,Yes,8.0
+18,"WPForms Lite","Beginner friendly WordPress contact form plugin. Use our Drag & Drop form builder to create your WordPress forms.",WPForms,Inactive,1.8.5.2,Yes,1.9.1.5

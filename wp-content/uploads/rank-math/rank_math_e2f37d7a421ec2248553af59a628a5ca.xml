@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//www.tongsthai.com/main-sitemap.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url>
+		<loc>https://www.tongsthai.com/</loc>
+		<lastmod>2024-12-05T16:41:28+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/about-us/</loc>
+		<lastmod>2024-12-05T10:05:44+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/tongs-thai-food/</loc>
+		<lastmod>2024-12-05T16:43:59+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/menus/</loc>
+		<lastmod>2024-12-05T10:10:49+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/private-dining/</loc>
+		<lastmod>2024-12-05T17:15:40+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/location/</loc>
+		<lastmod>2024-12-05T16:36:31+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/bubble-tea/</loc>
+		<lastmod>2017-10-11T20:46:32+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/desserts/</loc>
+		<lastmod>2017-10-11T20:47:12+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/our-garden/</loc>
+		<lastmod>2017-10-11T20:54:07+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/careers/</loc>
+		<lastmod>2024-01-16T20:41:26+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://www.tongsthai.com/jobs/</loc>
+		<lastmod>2024-12-05T17:13:33+00:00</lastmod>
+	</url>
+</urlset>

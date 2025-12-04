@@ -1,0 +1,32 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+Disallow: /trackback/
+Disallow: /feed/
+Disallow: /comments/
+Disallow: /category/
+Disallow: /tag/
+Disallow: /wp-content/plugins/
+Disallow: /readme.html
+Disallow: /refer/
+Allow: /wp-admin/admin-ajax.php
+Allow: /wp-content/uploads/
+
+#Googlebot
+User-Agent: Googlebot
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+Disallow: /trackback/
+Disallow: /feed/
+Disallow: /comments/
+Disallow: /category/
+Disallow: /tag/
+Disallow: /wp-content/plugins/
+Disallow: /readme.html
+Disallow: /refer/
+Allow: /wp-admin/admin-ajax.php
+Allow: /wp-content/uploads/
+Allow: *.js
+Allow: *.css
+
+Sitemap: https://www.tongsthai.com/sitemap.xml
